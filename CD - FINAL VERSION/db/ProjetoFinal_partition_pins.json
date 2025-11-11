@@ -1,0 +1,229 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "S[0]",
+					"strict" : false
+				},
+				{
+					"name" : "S[8]",
+					"strict" : false
+				},
+				{
+					"name" : "Contador[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Contador[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Contador[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[4]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[5]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[6]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[8]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[9]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[10]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[11]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[12]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[13]",
+					"strict" : false
+				},
+				{
+					"name" : "Shift[14]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[4]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[5]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[6]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[8]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[9]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[10]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[11]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[12]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[13]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[14]",
+					"strict" : false
+				},
+				{
+					"name" : "Soma[15]",
+					"strict" : false
+				},
+				{
+					"name" : "A[0]",
+					"strict" : false
+				},
+				{
+					"name" : "B[0]",
+					"strict" : false
+				},
+				{
+					"name" : "A[1]",
+					"strict" : false
+				},
+				{
+					"name" : "B[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[2]",
+					"strict" : false
+				},
+				{
+					"name" : "B[2]",
+					"strict" : false
+				},
+				{
+					"name" : "A[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "A[4]",
+					"strict" : false
+				},
+				{
+					"name" : "B[4]",
+					"strict" : false
+				},
+				{
+					"name" : "A[5]",
+					"strict" : false
+				},
+				{
+					"name" : "B[5]",
+					"strict" : false
+				},
+				{
+					"name" : "A[6]",
+					"strict" : false
+				},
+				{
+					"name" : "B[6]",
+					"strict" : false
+				},
+				{
+					"name" : "B[7]",
+					"strict" : false
+				},
+				{
+					"name" : "A[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Clk",
+					"strict" : false
+				},
+				{
+					"name" : "Rst",
+					"strict" : false
+				},
+				{
+					"name" : "Start",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Mon Nov  3 14:28:26 2025
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : ProjetoFinal
+Top-level Entity Name : Multiplicador
+Family : MAX 10
+Total logic elements : 83
+    Total combinational functions : 83
+    Dedicated logic registers : 7
+Total registers : 7
+Total pins : 70
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

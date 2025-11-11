@@ -1,0 +1,7 @@
+module ControleMultiplicacao(
+   output ativCont,
+   output limpaCont,
+   output acumula,
+   input Clk,
+	input Rst,
+   input Start);

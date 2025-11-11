@@ -1,0 +1,130 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Estudos/UEFS/PBLs/CD - FINAL VERSION/simulation/qsim
+vControleMultiplicacao
+Z1 !s110 1762188367
+!i10b 1
+!s100 kQ>EK;G@:L@3]9aU^@ffb3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I42?e`Fgze6?9h^;heoVZi1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1762188366
+Z4 8ProjetoFinal.vo
+Z5 FProjetoFinal.vo
+!i122 182
+L0 32 493
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1762188367.000000
+Z8 !s107 ProjetoFinal.vo|
+Z9 !s90 -work|work|ProjetoFinal.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+n@controle@multiplicacao
+vControleMultiplicacao_vlg_vec_tst
+R1
+!i10b 1
+!s100 n_VDVbd_e5OHf_i]D9]VU0
+R2
+I38D:?NSKH_h49T0IgQ7Gm3
+R3
+R0
+w1762188365
+8TesteControlador.vwf.vt
+FTesteControlador.vwf.vt
+!i122 183
+L0 30 78
+R6
+r1
+!s85 0
+31
+R7
+!s107 TesteControlador.vwf.vt|
+!s90 -work|work|TesteControlador.vwf.vt|
+!i113 1
+R10
+R11
+n@controle@multiplicacao_vlg_vec_tst
+vhard_block
+Z12 !s110 1762190987
+!i10b 1
+!s100 UjV7^?i:FdTfoUNo7ZA3Z0
+R2
+IJGH_l2XjJWa?VSle06g=L1
+R3
+R0
+Z13 w1762190985
+R4
+R5
+!i122 198
+L0 2975 45
+R6
+r1
+!s85 0
+31
+Z14 !s108 1762190987.000000
+R8
+R9
+!i113 1
+R10
+R11
+vMultiplicador
+R12
+!i10b 1
+!s100 8?LE^US[QGBYaTlg7kmKS0
+R2
+IC>2kW^<gMM]4<4Z=f6E[b0
+R3
+R0
+R13
+R4
+R5
+!i122 198
+L0 32 2942
+R6
+r1
+!s85 0
+31
+R14
+R8
+R9
+!i113 1
+R10
+R11
+n@multiplicador
+vMultiplicador_vlg_vec_tst
+R12
+!i10b 1
+!s100 4EP=hCDEPb9[ljm?jGRXS1
+R2
+IGi6lML84cRW7SbOg3c=SA1
+R3
+R0
+R13
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+!i122 199
+L0 30 134
+R6
+r1
+!s85 0
+31
+R14
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
+n@multiplicador_vlg_vec_tst
